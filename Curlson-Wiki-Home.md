@@ -1,4 +1,3 @@
-# Curlson Wiki
 _Welcome to the curlson official Wiki page_
 
 ## What is curlson?
